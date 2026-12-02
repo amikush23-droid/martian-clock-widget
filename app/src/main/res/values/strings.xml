@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Martian Clock Widget</string>
+    <string name="widget_name">Martian Clock</string>
+    <string name="widget_description">Four-ring Martian horological clock with Solar Angular Position rim, Archons, Chrones, Seconds, watchmaker gears, and Leap Chrone mode.</string>
+    <string name="pin_widget">Add Widget to Home Screen</string>
+    <string name="toggle_leap_preview">Preview Leap Chrone</string>
+    <string name="toggle_live_mode">Back to Live Clock</string>
+</resources>

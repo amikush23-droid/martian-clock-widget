@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pine_void">#0F261B</color>
+    <color name="pine_card">#173828</color>
+    <color name="archon_green">#3BBF77</color>
+    <color name="chrone_cream">#EEF8E3</color>
+    <color name="second_gold">#E8BE5A</color>
+    <color name="leap_champagne">#F5D996</color>
+    <color name="accent_gold">#E0B25A</color>
+</resources>
